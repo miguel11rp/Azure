@@ -1,0 +1,65 @@
+{
+  "id": "/subscriptions/d707cfe3-5a51-44ca-a03c-8e22f9f4f8ef/resourceGroups/Mirro/providers/Microsoft.Resources/deployments/Microsoft.Web-ASP-Portal-6f4f0df1-bf3b",
+  "name": "Microsoft.Web-ASP-Portal-6f4f0df1-bf3b",
+  "type": "Microsoft.Resources/deployments",
+  "properties": {
+    "templateHash": "6228528426896521289",
+    "parameters": {
+      "name": {
+        "type": "String",
+        "value": "Hola"
+      },
+      "location": {
+        "type": "String",
+        "value": "Canada Central"
+      },
+      "sku": {
+        "type": "String",
+        "value": "Free"
+      },
+      "skucode": {
+        "type": "String",
+        "value": "F1"
+      },
+      "workerSize": {
+        "type": "String",
+        "value": "0"
+      },
+      "workerSizeId": {
+        "type": "String",
+        "value": "0"
+      },
+      "numberOfWorkers": {
+        "type": "String",
+        "value": "1"
+      }
+    },
+    "mode": "Incremental",
+    "debugSetting": {
+      "detailLevel": "None"
+    },
+    "provisioningState": "Running",
+    "timestamp": "2026-03-11T11:11:11.2173018Z",
+    "duration": "PT1.1379346S",
+    "correlationId": "7bf4629f-0230-450d-8bdb-df800c2d9619",
+    "providers": [
+      {
+        "namespace": "Microsoft.Web",
+        "resourceTypes": [
+          {
+            "resourceType": "serverfarms",
+            "locations": [
+              "canadacentral"
+            ]
+          }
+        ]
+      }
+    ],
+    "dependencies": [],
+    "validationLevel": "Template"
+  },
+  "tags": {
+    "primaryResourceId": "/subscriptions/d707cfe3-5a51-44ca-a03c-8e22f9f4f8ef/resourcegroups/Mirro/providers/Microsoft.Web/serverFarms/Hola",
+    "marketplaceItemId": "Microsoft.AppServicePlanCreate"
+  }
+}
